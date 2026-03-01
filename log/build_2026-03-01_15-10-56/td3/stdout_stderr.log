@@ -1,0 +1,281 @@
+-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'copyright' to check source files copyright and LICENSE
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/anas/Bomba_system/build/td3
+Built target ament_cmake_python_symlink_td3
+running egg_info
+writing td3.egg-info/PKG-INFO
+writing dependency_links to td3.egg-info/dependency_links.txt
+writing top-level names to td3.egg-info/top_level.txt
+reading manifest file 'td3.egg-info/SOURCES.txt'
+writing manifest file 'td3.egg-info/SOURCES.txt'
+Built target ament_cmake_python_build_td3_egg
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//launch/exploration.launch.py
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//launch/pioneer3dx.rviz
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/laser/hokuyo.dae
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/laser/hokuyo.dae:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/Coordinates
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/Coordinates:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/back_rim.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/back_rim.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/back_sonar.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/back_sonar.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/center_hubcap.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/center_hubcap.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/center_wheel.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/center_wheel.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/chassis.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/chassis.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/front_rim.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/front_rim.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/front_sonar.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/front_sonar.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/left_hubcap.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/left_hubcap.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/left_wheel.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/left_wheel.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/right_hubcap.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/right_hubcap.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/right_wheel.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/right_wheel.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/swivel.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/swivel.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/top.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/meshes/p3dx/top.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/model.config
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/td_robot.sdf
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/td_robot_velodyne.sdf
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/CHANGELOG.rst
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/CHANGELOG.rst:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/CMakeLists.txt
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/CMakeLists.txt:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/launch/example-launch.py
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/launch/example-launch.py:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/meshes/HDL32E_base.dae
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/meshes/HDL32E_base.dae:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/meshes/HDL32E_base.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/meshes/HDL32E_base.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/meshes/HDL32E_scan.dae
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/meshes/HDL32E_scan.dae:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/meshes/HDL32E_scan.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/meshes/HDL32E_scan.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/meshes/VLP16_base_1.dae
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/meshes/VLP16_base_1.dae:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/meshes/VLP16_base_1.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/meshes/VLP16_base_1.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/meshes/VLP16_base_2.dae
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/meshes/VLP16_base_2.dae:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/meshes/VLP16_base_2.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/meshes/VLP16_base_2.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/meshes/VLP16_scan.dae
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/meshes/VLP16_scan.dae:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/meshes/VLP16_scan.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/meshes/VLP16_scan.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/base/base_link.dae
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/base/base_link.dae:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/base/base_linkOLD.dae
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/base/base_linkOLD.dae:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/lidar_base/YDlidar_base.dae
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/lidar_base/YDlidar_base.dae:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/lidar_head/YDlidar_head.dae
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/lidar_head/YDlidar_head.dae:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/sensors/camera/camera.dae
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/sensors/camera/camera.dae:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/sensors/front_lrf/front_lrf.dae
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/sensors/front_lrf/front_lrf.dae:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/sensors/front_lrf/lrf_texture.png
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/sensors/front_lrf/lrf_texture.png:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/sensors/gim30/gim30.dae
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/sensors/gim30/gim30.dae:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/sensors/gim30/gim30_lrf_texture.png
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/sensors/gim30/gim30_lrf_texture.png:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/sensors/gps/gps.dae
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/sensors/gps/gps.dae:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/sensors/gps/gps_texture.png
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/sensors/gps/gps_texture.png:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/sensors/rear_lrf/rear_lrf.dae
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/sensors/rear_lrf/rear_lrf.dae:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/sensors/rear_lrf/urg_texture.png
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/sensors/rear_lrf/urg_texture.png:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/suspension/front_left_link.dae
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/suspension/front_left_link.dae:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/suspension/front_right_link.dae
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/suspension/front_right_link.dae:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/suspension/rear_left_link.dae
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/suspension/rear_left_link.dae:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/suspension/rear_right_link.dae
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/suspension/rear_right_link.dae:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/wheel/wheel_link.dae
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/DAE/wheel/wheel_link.dae:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/base/base_link.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/base/base_link.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/base/base_link_old.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/base/base_link_old.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/lidar_base/YDlidar_base.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/lidar_base/YDlidar_base.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/lidar_head/YDlidar_head v4.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/lidar_head/YDlidar_head v4.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/sensors/front_lrf/front_lrf.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/sensors/front_lrf/front_lrf.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/sensors/gim30/gim30.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/sensors/gim30/gim30.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/sensors/gps/gps.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/sensors/gps/gps.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/sensors/rear_lrf/rear_lrf.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/sensors/rear_lrf/rear_lrf.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/suspension/FRONT_LEFT_LINKSTL.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/suspension/FRONT_LEFT_LINKSTL.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/suspension/FRONT_RIGHT_LINKSTL.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/suspension/FRONT_RIGHT_LINKSTL.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/suspension/REAR_LEFT_LINKSTL.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/suspension/REAR_LEFT_LINKSTL.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/suspension/REAR_RIGHT_LINKSTL.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/suspension/REAR_RIGHT_LINKSTL.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/suspension/sus_link.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/suspension/sus_link.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/wheel/robot_wheel.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/meshes/STL/wheel/robot_wheel.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/model.config
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/model.config:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/rs_robot.sdf
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/models/rs_robot/rs_robot.sdf:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/package.xml
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/package.xml:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/rviz/example.rviz
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/rviz/example.rviz:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/urdf/HDL-32E.urdf.xacro
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/urdf/HDL-32E.urdf.xacro:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/urdf/VLP-16.urdf.xacro
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/urdf/VLP-16.urdf.xacro:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/urdf/VLP-32C.urdf.xacro
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/urdf/VLP-32C.urdf.xacro:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/urdf/example.urdf.xacro
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/urdf/example.urdf.xacro:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/world/example.world
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/world/example.world:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/world/lio_sam.model
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//models/td_robot/velodyne_description/world/lio_sam.model:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/__pycache__/UI_model_test_IRL.cpython-310.pyc
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/__pycache__/exploration_node.cpython-310.pyc
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/__pycache__/pid.cpython-310.pyc
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/__pycache__/point_cloud2.cpython-310.pyc
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/__pycache__/replay_buffer.cpython-310.pyc
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/__pycache__/replay_buffer_transformer.cpython-310.pyc
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/exploration_node.py
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/gtrxl_torch/__init__.py
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/gtrxl_torch/__pycache__/__init__.cpython-310.pyc
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/gtrxl_torch/__pycache__/gtrxl_torch.cpython-310.pyc
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/gtrxl_torch/gtrxl_torch.py
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/__pycache__/velodyne_diff_env.cpython-310.pyc
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260130_194816_actor.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260130_194816_critic.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260130_200020_actor.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260130_200020_critic.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260130_200503_actor.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260130_200503_critic.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260130_202442_actor.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260130_202442_critic.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260130_213942_actor.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260130_213942_critic.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260130_214810_actor.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260130_214810_critic.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260130_221133_actor.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260130_221133_critic.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260131_004604_actor.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260131_004604_critic.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260131_010523_actor.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260131_010523_critic.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260131_011859_actor.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260131_011859_critic.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260131_012751_actor.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260131_012751_critic.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260131_013720_actor.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260131_013720_critic.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260131_015050_actor.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/pytorch_models/td3_pygame_diff_260131_015050_critic.pth
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/runs/td3_pygame_diff_260130_194303/events.out.tfevents.1769773383.anas-pc.8124.0
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/runs/td3_pygame_diff_260130_200020/events.out.tfevents.1769774420.anas-pc.10303.0
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/runs/td3_pygame_diff_260130_200503/events.out.tfevents.1769774703.anas-pc.10692.0
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/runs/td3_pygame_diff_260130_202442/events.out.tfevents.1769775883.anas-pc.14658.0
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/runs/td3_pygame_diff_260130_213942/events.out.tfevents.1769780382.anas-pc.29921.0
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/runs/td3_pygame_diff_260130_214810/events.out.tfevents.1769780891.anas-pc.31788.0
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/runs/td3_pygame_diff_260130_221133/events.out.tfevents.1769782293.anas-pc.37516.0
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/runs/td3_pygame_diff_260131_004604/events.out.tfevents.1769791564.anas-pc.56260.0
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/runs/td3_pygame_diff_260131_010523/events.out.tfevents.1769792724.anas-pc.60259.0
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/runs/td3_pygame_diff_260131_011859/events.out.tfevents.1769793540.anas-pc.63398.0
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/runs/td3_pygame_diff_260131_012751/events.out.tfevents.1769794072.anas-pc.65150.0
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/runs/td3_pygame_diff_260131_013720/events.out.tfevents.1769794640.anas-pc.67189.0
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/runs/td3_pygame_diff_260131_015050/events.out.tfevents.1769795450.anas-pc.70021.0
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/test_diff_env.py
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/train_diff_env.py
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/velodyne_diff_env.py
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//scripts/simulated_pygame/verify_diff_env.py
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/box.urdf
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/large_box.urdf
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/laser/hokuyo.dae
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/laser/hokuyo.dae:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/Coordinates
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/Coordinates:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/back_rim.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/back_rim.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/back_sonar.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/back_sonar.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/center_hubcap.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/center_hubcap.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/center_wheel.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/center_wheel.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/chassis.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/chassis.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/front_rim.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/front_rim.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/front_sonar.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/front_sonar.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/left_hubcap.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/left_hubcap.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/left_wheel.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/left_wheel.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/right_hubcap.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/right_hubcap.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/right_wheel.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/right_wheel.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/swivel.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/swivel.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/top.stl
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/meshes/p3dx/top.stl:Zone.Identifier
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/small_box.urdf
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/tall_box.urdf
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/td_robot.sdf
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/td_robot.urdf
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//urdf/wider_box.urdf
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//worlds/empty.world
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//worlds/limited_world.world
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//worlds/small_house.world
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//worlds/td3.world
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//worlds/td3_variable.world
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3//worlds/unlimited_world.world
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3/environment/pythonpath.sh
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/share/td3/environment/pythonpath.dsv
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/local/lib/python3.10/dist-packages/td3-0.0.0-py3.10.egg-info/PKG-INFO
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/local/lib/python3.10/dist-packages/td3-0.0.0-py3.10.egg-info/SOURCES.txt
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/local/lib/python3.10/dist-packages/td3-0.0.0-py3.10.egg-info/dependency_links.txt
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/local/lib/python3.10/dist-packages/td3-0.0.0-py3.10.egg-info/top_level.txt
+-- Up-to-date symlink: /home/anas/Bomba_system/install/td3/local/lib/python3.10/dist-packages/td3/__init__.py
+-- Symlinking: /home/anas/Bomba_system/install/td3/lib/td3/exploration_node.py
+-- Symlinking: /home/anas/Bomba_system/install/td3/lib/td3/exploration.launch.py
+[31mCMake Error at ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:209 (message):
+  ament_cmake_symlink_install_programs() can't find
+  '/home/anas/Bomba_system/src/td3/launch/robot_state_publisher.launch.py'
+Call Stack (most recent call first):
+  ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:334 (ament_cmake_symlink_install_programs)
+  cmake_install.cmake:46 (include)
+
+[0m

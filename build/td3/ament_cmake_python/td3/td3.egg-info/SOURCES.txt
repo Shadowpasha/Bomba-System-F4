@@ -1,0 +1,6 @@
+setup.py
+td3/__init__.py
+td3.egg-info/PKG-INFO
+td3.egg-info/SOURCES.txt
+td3.egg-info/dependency_links.txt
+td3.egg-info/top_level.txt

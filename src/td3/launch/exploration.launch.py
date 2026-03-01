@@ -11,57 +11,15 @@ from launch_ros.actions import Node
 
 def generate_launch_description():
     # --- Configuration ---
-    use_sim_time = LaunchConfiguration('use_sim_time', default='true')
+    use_sim_time = LaunchConfiguration('use_sim_time', default='false')
     world_file_name = 'small_house.world'
     
     # Paths
     pkg_td3 = get_package_share_directory('td3')
-    pkg_gazebo_ros = get_package_share_directory('gazebo_ros')
     pkg_slam_toolbox = get_package_share_directory('slam_toolbox')
     
-    world_path = os.path.join(pkg_td3, 'worlds', world_file_name)
     rviz_file = os.path.join(pkg_td3, 'launch', 'pioneer3dx.rviz') # Re-using existing rviz config for now
     
-    # --- Environment Configuration ---
-    # Ensure GAZEBO_MODEL_PATH includes the 'models' directory of the 'td3' package
-    # This allows Gazebo to find 'model://td_robot'
-    # We also add the user's local gazebo models path to ensure AWS/other global models are found
-    
-    model_path = os.path.join(pkg_td3, 'models')
-    user_models_path = os.path.expanduser("~/.gazebo/models")
-    workspace_install_path = os.path.join(os.path.dirname(os.path.dirname(pkg_td3)), 'lib')
-    
-    set_model_path = AppendEnvironmentVariable(
-        'GAZEBO_MODEL_PATH',
-        os.path.join(model_path, '') + os.pathsep + os.path.join(user_models_path, '')
-    )
-    
-    set_plugin_path = AppendEnvironmentVariable(
-        'GAZEBO_PLUGIN_PATH',
-        workspace_install_path
-    )
-    
-    # --- Gazebo ---
-    gazebo_server = IncludeLaunchDescription(
-        PythonLaunchDescriptionSource(
-            os.path.join(pkg_gazebo_ros, 'launch', 'gzserver.launch.py')
-        ),
-        launch_arguments={'world': world_path}.items(),
-    )
-
-    gazebo_client = IncludeLaunchDescription(
-        PythonLaunchDescriptionSource(
-            os.path.join(pkg_gazebo_ros, 'launch', 'gzclient.launch.py')
-        ),
-    )
-
-    # --- Robot State Publisher ---
-    robot_state_publisher = IncludeLaunchDescription(
-        PythonLaunchDescriptionSource(
-            os.path.join(pkg_td3, 'launch', 'robot_state_publisher.launch.py')
-        ),
-        launch_arguments={'use_sim_time': use_sim_time}.items(),
-    )
 
     # --- SLAM Toolbox ---
     slam_toolbox = IncludeLaunchDescription(
@@ -122,16 +80,11 @@ def generate_launch_description():
     )
 
     return LaunchDescription([
-        set_model_path,
-        set_plugin_path,
         DeclareLaunchArgument(
             'use_sim_time',
-            default_value='true',
+            default_value='false',
             description='Use simulation (Gazebo) clock if true'
         ),
-        gazebo_server,
-        gazebo_client,
-        robot_state_publisher,
         slam_toolbox,
         tf_base_footprint,
         rviz,

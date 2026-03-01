@@ -3,6 +3,8 @@
 import rclpy
 from rclpy.node import Node
 import numpy as np
+import os
+from ament_index_python.packages import get_package_share_directory
 # Fix for transforms3d/numpy compatibility
 if not hasattr(np, 'float'):
     np.float = float
@@ -32,6 +34,19 @@ TIME_DELTA = 0.1
 ENVIRONMENT_DIM = 40  # Needed for TD3 observation shape
 ROBOT_DIM = 4
 LIDAR_RANGE = 10.0 # Max range for TD3 normalization
+ 
+# --- Topic Settings ---
+TOPIC_SCAN = '/scan'
+TOPIC_ODOM = '/odom'
+TOPIC_CMD_VEL = '/cmd_vel'
+TOPIC_MAP = '/map'
+TOPIC_FRONT_MARKERS = '/exploration_markers'
+TOPIC_SUBGOAL = '/sub_goal'
+TOPIC_PATH = '/planned_path'
+TOPIC_INFLATION = '/inflation_layer'
+TOPIC_MANUAL_OVERRIDE = '/manual_override'
+TOPIC_EMERGENCY_RETURN = '/emergency_return'
+TOPIC_START_EXPLORATION = '/start_exploration'
 
 # TD3 Network Classes (Copied and adapted from test_velodyne_node_boxes.py)
 class Actor(nn.Module):
@@ -555,7 +570,10 @@ class ExplorationNode(Node):
         super().__init__('exploration_node')
 
         # --- Parameters ---
-        self.declare_parameter('td3_model_path', '/home/anas/RL_research_workspace/src/td3/scripts/simulated_pygame/pytorch_models')
+        pkg_share = get_package_share_directory('td3')
+        default_model_path = os.path.join(pkg_share, 'scripts', 'simulated_pygame', 'pytorch_models')
+        
+        self.declare_parameter('td3_model_path', default_model_path)
         self.declare_parameter('td3_model_file', 'td3_pygame_diff_260131_015050')
         self.declare_parameter('use_theta_star', False)
         
@@ -594,19 +612,19 @@ class ExplorationNode(Node):
         self.planner = ThetaStarPlanner(robot_radius=0.3, use_theta_star=self.use_theta_star) # Reduced from 0.42 to give room for inflation cost
 
         # --- ROS Communication ---
-        self.sub_map = self.create_subscription(OccupancyGrid, '/map', self.map_callback, 10)
-        self.sub_odom = self.create_subscription(Odometry, '/odom', self.odom_callback, 10)
-        self.sub_lidar = self.create_subscription(LaserScan, '/scan', self.lidar_callback, 10)
-        self.sub_manual = self.create_subscription(Bool, '/manual_override', self.manual_callback, 10)
-        self.sub_emergency = self.create_subscription(Bool, '/emergency_return', self.emergency_callback, 10)
-        self.sub_start = self.create_subscription(Bool, '/start_exploration', self.start_callback, 10)
+        self.sub_map = self.create_subscription(OccupancyGrid, TOPIC_MAP, self.map_callback, 10)
+        self.sub_odom = self.create_subscription(Odometry, TOPIC_ODOM, self.odom_callback, 10)
+        self.sub_lidar = self.create_subscription(LaserScan, TOPIC_SCAN, self.lidar_callback, 10)
+        self.sub_manual = self.create_subscription(Bool, TOPIC_MANUAL_OVERRIDE, self.manual_callback, 10)
+        self.sub_emergency = self.create_subscription(Bool, TOPIC_EMERGENCY_RETURN, self.emergency_callback, 10)
+        self.sub_start = self.create_subscription(Bool, TOPIC_START_EXPLORATION, self.start_callback, 10)
         
         # Publishers
-        self.pub_vel = self.create_publisher(Twist, '/cmd_vel', 10)
-        self.pub_markers = self.create_publisher(MarkerArray, '/exploration_markers', 10)
-        self.pub_subgoal = self.create_publisher(Marker, '/sub_goal', 10)
-        self.pub_planned_path = self.create_publisher(Path, '/planned_path', 10)
-        self.pub_inflation_layer = self.create_publisher(OccupancyGrid, '/inflation_layer', 10) # New publisher for inflation layer
+        self.pub_vel = self.create_publisher(Twist, TOPIC_CMD_VEL, 10)
+        self.pub_markers = self.create_publisher(MarkerArray, TOPIC_FRONT_MARKERS, 10)
+        self.pub_subgoal = self.create_publisher(Marker, TOPIC_SUBGOAL, 10)
+        self.pub_planned_path = self.create_publisher(Path, TOPIC_PATH, 10)
+        self.pub_inflation_layer = self.create_publisher(OccupancyGrid, TOPIC_INFLATION, 10) # New publisher for inflation layer
         
         # --- Behavior Tree ---
         self.blackboard = py_trees.blackboard.Client(name="ExplorationNode")
